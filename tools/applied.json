@@ -12,7 +12,8 @@
     "timer-live-region",
     "skip-link-style",
     "skip-link-html",
-    "pantry-search-attrs"
+    "pantry-search-attrs",
+    "ps-toggle-aria-expanded"
   ],
   "runs": [
     {
@@ -92,6 +93,12 @@
       "id": "pantry-search-attrs",
       "result": "applied",
       "title": "食材页搜索框补 enterkeyhint / autocapitalize"
+    },
+    {
+      "date": "2026-11-28",
+      "id": "ps-toggle-aria-expanded",
+      "result": "applied",
+      "title": "已选横条补 aria-expanded / aria-controls"
     }
   ],
   "failed": {}

@@ -393,7 +393,7 @@
     }).join('');
 
     bar.innerHTML =
-      '<button class="ps-bar" type="button" id="ps-toggle">' +
+      '<button class="ps-bar" type="button" id="ps-toggle" aria-expanded="' + (state.pantryOpen ? 'true' : 'false') + '" aria-controls="ps">' +
         '<span class="ps-count">已选 ' + names.length + ' 种</span>' +
         '<span class="ps-hint">' + (names.length ? esc(names.slice(0, 3).join('、')) + (names.length > 3 ? '…' : '') : '点下方食材加入') + '</span>' +
         '<span class="ps-caret">▾</span>' +
@@ -405,6 +405,7 @@
     $('#ps-toggle', bar).addEventListener('click', function () {
       state.pantryOpen = !state.pantryOpen;
       bar.classList.toggle('open', state.pantryOpen);
+      $('#ps-toggle', bar).setAttribute('aria-expanded', String(state.pantryOpen));
     });
     $('#ps-clear', bar).addEventListener('click', function () {
       state.sel.clear();
