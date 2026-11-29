@@ -13,7 +13,8 @@
     "skip-link-style",
     "skip-link-html",
     "pantry-search-attrs",
-    "ps-toggle-aria-expanded"
+    "ps-toggle-aria-expanded",
+    "touch-target-44"
   ],
   "runs": [
     {
@@ -99,6 +100,12 @@
       "id": "ps-toggle-aria-expanded",
       "result": "applied",
       "title": "已选横条补 aria-expanded / aria-controls"
+    },
+    {
+      "date": "2026-11-29",
+      "id": "touch-target-44",
+      "result": "applied",
+      "title": "小圆按钮热区补到 44px"
     }
   ],
   "failed": {}

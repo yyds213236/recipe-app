@@ -700,6 +700,16 @@ a{ color: var(--brand); text-decoration: none; }
   display: grid; place-items: center;
   background: var(--bg-soft); color: var(--ink-3); font-size: 15px;
 }
+
+/* 小圆按钮视觉保持 34px，热区补到 44×44（透明层，不影响布局与对齐） */
+.sh-close, .bi-remove{ position: relative; }
+.sh-close::after, .bi-remove::after{
+  content: "";
+  position: absolute;
+  left: 50%; top: 50%;
+  width: 44px; height: 44px;
+  transform: translate(-50%, -50%);
+}
 .basket-actions{ display: flex; gap: 10px; margin: 14px 0 6px; }
 .basket-actions .btn-primary{ width: auto; flex: 2; min-height: 46px; font-size: 14px; }
 .btn-secondary{
