@@ -14,7 +14,8 @@
     "skip-link-html",
     "pantry-search-attrs",
     "ps-toggle-aria-expanded",
-    "touch-target-44"
+    "touch-target-44",
+    "longpress-copy-name"
   ],
   "runs": [
     {
@@ -106,6 +107,12 @@
       "id": "touch-target-44",
       "result": "applied",
       "title": "小圆按钮热区补到 44px"
+    },
+    {
+      "date": "2026-11-30",
+      "id": "longpress-copy-name",
+      "result": "applied",
+      "title": "长按菜名复制菜名"
     }
   ],
   "failed": {}
