@@ -15,7 +15,8 @@
     "pantry-search-attrs",
     "ps-toggle-aria-expanded",
     "touch-target-44",
-    "longpress-copy-name"
+    "longpress-copy-name",
+    "result-overflow-hint"
   ],
   "runs": [
     {
@@ -113,6 +114,12 @@
       "id": "longpress-copy-name",
       "result": "applied",
       "title": "长按菜名复制菜名"
+    },
+    {
+      "date": "2026-12-01",
+      "id": "result-overflow-hint",
+      "result": "applied",
+      "title": "结果页分组超过 40 道时给出提示"
     }
   ],
   "failed": {}

@@ -582,7 +582,11 @@
       return '<section class="res-group"><div class="res-group-head">' +
         '<h3>' + title + '</h3><span class="pill ' + pillCls + '">' + pillText + '</span>' +
         (hint ? '<span style="font-size:11.5px;color:var(--ink-3)">' + hint + '</span>' : '') +
-        '</div>' + cards + '</section>';
+        '</div>' + cards +
+        (arr.length > 40
+          ? '<div class="inline-hint" style="margin:8px 2px 0">这一组还有 ' + (arr.length - 40) + ' 道没展开，用搜索缩小范围更快</div>'
+          : '') +
+        '</section>';
     }
 
     var body = '';
