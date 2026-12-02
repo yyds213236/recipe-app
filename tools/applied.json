@@ -16,7 +16,8 @@
     "ps-toggle-aria-expanded",
     "touch-target-44",
     "longpress-copy-name",
-    "result-overflow-hint"
+    "result-overflow-hint",
+    "reduced-motion-scroll"
   ],
   "runs": [
     {
@@ -120,6 +121,12 @@
       "id": "result-overflow-hint",
       "result": "applied",
       "title": "结果页分组超过 40 道时给出提示"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "reduced-motion-scroll",
+      "result": "applied",
+      "title": "尊重 prefers-reduced-motion 的滚动动画"
     }
   ],
   "failed": {}

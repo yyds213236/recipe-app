@@ -94,6 +94,8 @@
   var DIFF = { 1: ['简单', '●○○'], 2: ['中等', '●●○'], 3: ['进阶', '●●●'] };
   function diffText(d) { return (DIFF[d] || DIFF[1])[0]; }
   function diffDots(d) { return (DIFF[d] || DIFF[1])[1]; }
+  var reduceMotion = window.matchMedia ? window.matchMedia('(prefers-reduced-motion: reduce)') : null;
+  function scrollBehavior() { return reduceMotion && reduceMotion.matches ? 'auto' : 'smooth'; }
 
   var toastEl = null, toastTimer = 0;
   function toast(msg) {
@@ -742,7 +744,7 @@
         }).join('\n') + '\n共 ' + items.length + ' 项';
       copyText(text);
     });
-    if (!noScroll) root.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    if (!noScroll) root.scrollIntoView({ behavior: scrollBehavior(), block: 'start' });
   }
 
   function copyText(text) {
@@ -992,7 +994,7 @@
       doneMap[cur] = true;
       renderSteps();
       var next = stepsEl.querySelector('.step.current');
-      if (next) next.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      if (next) next.scrollIntoView({ behavior: scrollBehavior(), block: 'center' });
       else toast('最后一步了，收工开饭 🎉');
     });
 
@@ -1019,7 +1021,7 @@
     var block = $('#timer-block');
     if (!block) return;
     block.hidden = !block.hidden;
-    if (!block.hidden) block.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    if (!block.hidden) block.scrollIntoView({ behavior: scrollBehavior(), block: 'nearest' });
   }
 
   function audioCtx() {
