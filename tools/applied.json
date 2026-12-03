@@ -17,7 +17,8 @@
     "touch-target-44",
     "longpress-copy-name",
     "result-overflow-hint",
-    "reduced-motion-scroll"
+    "reduced-motion-scroll",
+    "content-visibility"
   ],
   "runs": [
     {
@@ -127,6 +128,12 @@
       "id": "reduced-motion-scroll",
       "result": "applied",
       "title": "尊重 prefers-reduced-motion 的滚动动画"
+    },
+    {
+      "date": "2026-12-03",
+      "id": "content-visibility",
+      "result": "applied",
+      "title": "卡片网格加 content-visibility: auto"
     }
   ],
   "failed": {}

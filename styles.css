@@ -269,6 +269,12 @@ a{ color: var(--brand); text-decoration: none; }
   min-height: 128px;
 }
 .card:active{ transform: scale(.975); }
+
+/* 长列表：屏幕外的卡片跳过排版计算，首屏只排看得见的那些 */
+.card, .res-card{
+  content-visibility: auto;
+  contain-intrinsic-size: auto 128px;
+}
 @media (hover: hover){
   .card:hover{ transform: translateY(-2px); box-shadow: var(--shadow-m); border-color: color-mix(in srgb, var(--brand) 25%, var(--line)); }
 }
