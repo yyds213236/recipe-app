@@ -103,6 +103,9 @@ a{ color: var(--brand); text-decoration: none; }
   max-width: 720px;
   margin: 0 auto;
   padding: 0 16px calc(var(--tabbar-h) + var(--safe-b) + 20px);
+  /* 横屏刘海屏：左右也留出安全区，正文不被圆角切掉 */
+  padding-left: calc(16px + env(safe-area-inset-left, 0px));
+  padding-right: calc(16px + env(safe-area-inset-right, 0px));
   min-height: 100vh;
 }
 @media (min-width: 900px){

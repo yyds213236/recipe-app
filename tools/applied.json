@@ -18,7 +18,8 @@
     "longpress-copy-name",
     "result-overflow-hint",
     "reduced-motion-scroll",
-    "content-visibility"
+    "content-visibility",
+    "safe-area-inset"
   ],
   "runs": [
     {
@@ -134,6 +135,12 @@
       "id": "content-visibility",
       "result": "applied",
       "title": "卡片网格加 content-visibility: auto"
+    },
+    {
+      "date": "2026-12-04",
+      "id": "safe-area-inset",
+      "result": "applied",
+      "title": "横屏刘海屏补左右安全区"
     }
   ],
   "failed": {}
