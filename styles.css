@@ -66,6 +66,8 @@ html, body{
   line-height: 1.5;
   -webkit-font-smoothing: antialiased;
   overflow-x: hidden;
+  /* iOS：滚到顶/底不再整页回弹，也不会下拉刷新把页面刷掉 */
+  overscroll-behavior-y: none;
 }
 
 body{

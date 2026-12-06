@@ -20,7 +20,8 @@
     "reduced-motion-scroll",
     "content-visibility",
     "safe-area-inset",
-    "dark-contrast-difficulty"
+    "dark-contrast-difficulty",
+    "overscroll-behavior"
   ],
   "runs": [
     {
@@ -148,6 +149,12 @@
       "id": "dark-contrast-difficulty",
       "result": "applied",
       "title": "修深色模式下难度文字的对比度"
+    },
+    {
+      "date": "2026-12-06",
+      "id": "overscroll-behavior",
+      "result": "applied",
+      "title": "关掉整页橡皮筋回弹"
     }
   ],
   "failed": {}
