@@ -21,7 +21,8 @@
     "content-visibility",
     "safe-area-inset",
     "dark-contrast-difficulty",
-    "overscroll-behavior"
+    "overscroll-behavior",
+    "noscript-banner"
   ],
   "runs": [
     {
@@ -155,6 +156,12 @@
       "id": "overscroll-behavior",
       "result": "applied",
       "title": "关掉整页橡皮筋回弹"
+    },
+    {
+      "date": "2026-12-07",
+      "id": "noscript-banner",
+      "result": "applied",
+      "title": "补 <noscript> 提示条"
     }
   ],
   "failed": {}
