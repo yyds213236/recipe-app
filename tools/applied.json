@@ -22,7 +22,8 @@
     "safe-area-inset",
     "dark-contrast-difficulty",
     "overscroll-behavior",
-    "noscript-banner"
+    "noscript-banner",
+    "text-size-adjust"
   ],
   "runs": [
     {
@@ -162,6 +163,12 @@
       "id": "noscript-banner",
       "result": "applied",
       "title": "补 <noscript> 提示条"
+    },
+    {
+      "date": "2026-12-08",
+      "id": "text-size-adjust",
+      "result": "applied",
+      "title": "锁住 iOS 横屏自动放大字号"
     }
   ],
   "failed": {}
