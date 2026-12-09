@@ -23,7 +23,8 @@
     "dark-contrast-difficulty",
     "overscroll-behavior",
     "noscript-banner",
-    "text-size-adjust"
+    "text-size-adjust",
+    "404-page"
   ],
   "runs": [
     {
@@ -169,6 +170,12 @@
       "id": "text-size-adjust",
       "result": "applied",
       "title": "锁住 iOS 横屏自动放大字号"
+    },
+    {
+      "date": "2026-12-09",
+      "id": "404-page",
+      "result": "applied",
+      "title": "新增 404.html"
     }
   ],
   "failed": {}
